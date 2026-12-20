@@ -1,0 +1,40 @@
+# 기본 정책: 모든 파일 및 디렉터리 제외
+*
+
+# 루트 공개 허용 파일
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/CLAUDE.md
+!/WIKI_SCHEMA.md
+
+# 공개 Wiki 탐색에 필요한 디렉터리
+!/wiki/
+!/wiki/literature/
+!/wiki/concepts/
+!/wiki/theories/
+!/wiki/methodology/
+
+# 공개 Wiki 관리 파일
+!/wiki/index.md
+!/wiki/overview.md
+!/wiki/log.md
+
+# 공개 지식 예시
+!/wiki/literature/Hevner-et-al-2004.md
+!/wiki/literature/Peffers-et-al-2007.md
+!/wiki/literature/Venable-et-al-2016.md
+!/wiki/concepts/evaluation-purpose.md
+!/wiki/theories/information-processing-theory.md
+!/wiki/methodology/design-science-research.md
+
+# 공개 실습 검증 요약
+!/evaluation/
+!/evaluation/summary.md
+!/evaluation/ingest-results.md
+!/evaluation/query-results.md
+!/evaluation/lint-results.md
+
+# 공개 자산 관리 지침
+!/assets/
+!/assets/README.md
